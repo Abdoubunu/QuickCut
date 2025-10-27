@@ -1,0 +1,271 @@
+.hero-section {
+  position: relative;
+  height: 100vh;
+  background-image: url('hero.jpg');
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hero-section .overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: #000000;
+  opacity: 0.3;
+}
+
+.hero-section .hero-content {
+  position: relative;
+  z-index: 10;
+  text-align: left;
+  max-width: 50%;
+}
+
+@media (max-width: 768px) {
+  .hero-section .hero-content {
+    max-width: 100%;
+    text-align: center;
+  }
+}
+
+.hero-section .text-content h1 {
+  color: #ffffff;
+  font-size: 2.5rem;
+  font-weight: bold;
+  margin-bottom: 1rem;
+}
+
+@media (min-width: 768px) {
+  .hero-section .text-content h1 {
+    font-size: 3rem;
+  }
+}
+
+.hero-section .text-content p {
+  color: #ffffff;
+  font-size: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.hero-section .text-content .book-btn {
+  background-color: #ffffff;
+  color: #115e59;
+  padding: 0.75rem 1.5rem;
+  border: none;
+  border-radius: 0.25rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.hero-section .text-content .book-btn:hover {
+  background-color: #f3f4f6;
+}
+
+.hero-section .scroll-down {
+  position: absolute;
+  bottom: 2rem;
+  left: 50%;
+  transform: translateX(-50%);
+  color: #ffffff;
+  font-size: 1.5rem;
+  opacity: 0.7;
+  cursor: pointer;
+  transition: opacity 0.3s ease;
+}
+
+.hero-section .scroll-down:hover {
+  opacity: 1;
+}
+
+.confidence {
+  background-color: #f9fafb;
+  padding: 4rem 0;
+}
+
+.confidence .container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+.confidence .content-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+@media (min-width: 768px) {
+  .confidence .content-wrapper {
+    flex-direction: row;
+    justify-content: space-between;
+  }
+}
+
+.confidence .text-part {
+  flex: 1;
+  margin-bottom: 2rem;
+}
+
+@media (min-width: 768px) {
+  .confidence .text-part {
+    margin-bottom: 0;
+    margin-right: 2rem;
+  }
+}
+
+.confidence .since {
+  color: #6b7280;
+  font-size: 0.875rem;
+  margin-bottom: 1rem;
+}
+
+.confidence h2 {
+  color: #111827;
+  font-size: 2rem;
+  font-weight: bold;
+  margin-bottom: 1rem;
+}
+
+.confidence p {
+  color: #6b7280;
+  margin-bottom: 1rem;
+}
+
+.confidence .checks {
+  list-style: none;
+  padding: 0;
+  margin-bottom: 1.5rem;
+}
+
+.confidence .checks li {
+  display: flex;
+  align-items: center;
+  color: #6b7280;
+  margin-bottom: 0.5rem;
+}
+
+.confidence .check {
+  color: #10b981;
+  margin-right: 0.5rem;
+  font-weight: bold;
+}
+
+.confidence .book-btn {
+  background-color: #115e59;
+  color: #ffffff;
+  padding: 0.75rem 1.5rem;
+  border: none;
+  border-radius: 0.25rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.confidence .book-btn:hover {
+  background-color: #134e4a;
+}
+
+.confidence .image-part {
+  flex: 1;
+}
+
+.confidence .image-part img {
+  width: 100%;
+  height: 500px;
+  border-radius: 1rem;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  object-fit: cover;
+}
+
+.mastering {
+  background-color: #ffffff;
+  padding: 4rem 0;
+}
+
+.mastering .container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+.mastering .content-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+@media (min-width: 768px) {
+  .mastering .content-wrapper {
+    flex-direction: row;
+    justify-content: space-between;
+  }
+}
+
+.mastering .image-part {
+  flex: 1;
+  margin-bottom: 2rem;
+}
+
+@media (min-width: 768px) {
+  .mastering .image-part {
+    margin-bottom: 0;
+    margin-right: 2rem;
+  }
+}
+
+.mastering .image-part img {
+  width: 100%;
+  border-radius: 1rem;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.mastering .text-part {
+  flex: 1;
+}
+
+.mastering .experience {
+  color: #6b7280;
+  font-size: 0.875rem;
+  margin-bottom: 1rem;
+}
+
+.mastering h2 {
+  color: #111827;
+  font-size: 2rem;
+  font-weight: bold;
+  margin-bottom: 1rem;
+}
+
+.mastering p {
+  color: #6b7280;
+  margin-bottom: 1rem;
+}
+
+.mastering .founder {
+  color: #10b981;
+  font-size: 0.875rem;
+  margin-bottom: 0.25rem;
+}
+
+.mastering .name {
+  color: #111827;
+  font-weight: bold;
+}
+
+.mastering .story-btn {
+  background-color: #115e59;
+  color: #ffffff;
+  padding: 0.75rem 1.5rem;
+  border: none;
+  border-radius: 0.25rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.mastering .story-btn:hover {
+  background-color: #134e4a;
+}
