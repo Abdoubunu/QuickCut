@@ -134,6 +134,8 @@ const Fourth = () => {
                 <option value="9:00 AM">9:00 AM</option>
                 <option value="10:00 AM">10:00 AM</option>
                 <option value="11:00 AM">11:00 AM</option>
+                <option value="11:00 AM">12:00 PM</option>
+                <option value="11:00 AM">1:00 PM</option>
               </select>
               <select defaultValue="">
                 <option value="" disabled>Services</option>
